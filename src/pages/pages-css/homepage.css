@@ -1,0 +1,29 @@
+.homepage-article {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-block: 2rem;
+
+}
+
+.homepage-article:first-child {
+    flex-direction: column;
+}
+
+.p {
+    text-align: center;
+}
+
+.explore-btn {
+    border: 2px solid #7597A8;
+    border-radius: 8px;
+    color: #435660;
+    justify-self: center;
+    padding: 5px 10px;
+    font-size: 1.2rem;
+    
+}
+
+.explore-btn:hover {
+    background-color: #f0c0a8;
+}

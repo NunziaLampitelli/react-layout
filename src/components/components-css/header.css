@@ -1,0 +1,41 @@
+.header {
+    width: 100%;
+    display: flex;
+    height: 100px;
+    align-items: center;
+    justify-content: center;
+    background-color: #7597a8;
+    color: #dceff9;
+    flex-wrap: wrap;
+    font-family: "Dawning of a New Day", cursive;
+}
+
+.header * {
+    width: 30%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+     
+}
+
+.header h1 {
+    text-align: center;
+    width: 100%;
+    font-size: 2rem;
+}
+.header img {
+    height: 50px;
+    width: 50px;
+    filter: invert();
+}
+
+.header-navbar a, .header-navbar a:visited
+{   
+ color: #dceff9;
+  font-size: 1.5rem;
+}
+
+.header-navbar a:hover {
+    font-size: bold;
+    color: black;
+}
